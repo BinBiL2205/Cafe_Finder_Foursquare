@@ -1,0 +1,11 @@
+name = "cafe-finder-api"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# Secrets (jangan taruh di file ini):
+#   npx wrangler secret put SUPABASE_URL
+#   npx wrangler secret put SUPABASE_SERVICE_ROLE_KEY
+#   npx wrangler secret put atbrtgfgfbagait,pqvbczfgmuofmhj
+# Variabel biasa: daftar origin frontend yang diizinkan (pisahkan dengan koma)
+[vars]
+ALLOWED_ORIGIN = "http://localhost:5173"
